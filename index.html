@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bundle Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 class="page-title">Buy 3 and Save 30%</h1>
+
+  <div class="container">
+    <!-- Product Grid -->
+    <main class="product-grid" id="product-grid"></main>
+
+    <!-- Sidebar -->
+    <aside class="bundle-sidebar">
+      <h2>Create a Bundle</h2>
+      <p class="subtitle">Add at least 3 products and Save 30%.</p>
+      <ul id="selected-products"></ul>
+
+      <div class="pricing">
+        <p class="discount-row" id="discount-row">
+          Discount: -$<span id="discount">0</span> (30%)
+        </p>
+        <p class="subtotal">
+          Subtotal: $<span id="subtotal">0</span>
+        </p>
+      </div>
+
+      <button id="add-bundle-btn" disabled>Add 3 Items to Proceed</button>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
